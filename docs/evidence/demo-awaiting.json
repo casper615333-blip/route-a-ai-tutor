@@ -1,0 +1,100 @@
+{
+  "id": "4e104de3843945fca3e1b6487abf5b9c",
+  "query": "請查詢 S1 滿分需要什麼，再計算 12+8，並匯出結果",
+  "version": "improved",
+  "status": "awaiting_confirmation",
+  "index": 2,
+  "max_steps": 4,
+  "steps": [
+    {
+      "tool": "search_rubric",
+      "argument": "請查詢 S1 滿分需要什麼",
+      "worker": "Research Worker",
+      "skill": "skills/research/SKILL.md",
+      "result": {
+        "text": "S1 占 12 分。滿分要有自建 agent loop、至少 2 個工具（其中 1 個透過自建 MCP server）、步數上限，以及危險工具執行前由人確認。若只有 1 個工具或沒有步數上限，可能只得部分分數。",
+        "citations": [
+          {
+            "id": "S1",
+            "source": "路線 A 實際評分方式／必交項目表 S1",
+            "score": 0.12626
+          }
+        ],
+        "candidates": [
+          {
+            "id": "S1",
+            "title": "Agent 與工具",
+            "text": "S1 占 12 分。滿分要有自建 agent loop、至少 2 個工具（其中 1 個透過自建 MCP server）、步數上限，以及危險工具執行前由人確認。若只有 1 個工具或沒有步數上限，可能只得部分分數。",
+            "source": "路線 A 實際評分方式／必交項目表 S1",
+            "score": 0.12626
+          },
+          {
+            "id": "REPO",
+            "title": "繳交儲存庫與版本",
+            "text": "專案放在 GitHub 即可，不需要部署到雲端。評分只看 v1.0 tag；評分對照若沒有指到證據，該項視為無法示範。",
+            "source": "路線 A 實際評分方式／repo 必備檔案下方",
+            "score": 0.10452
+          },
+          {
+            "id": "S4",
+            "title": "容器化與 CI",
+            "text": "S4 占 8 分。滿分要求 docker compose up 一行指令在本機啟動，以及 GitHub Actions 執行測試且綠燈。只有其中一項屬部分得分。",
+            "source": "路線 A 實際評分方式／必交項目表 S4",
+            "score": 0.07215
+          }
+        ]
+      }
+    },
+    {
+      "tool": "calculate",
+      "argument": "12+8",
+      "worker": "Calculation Worker",
+      "skill": "skills/calculation/SKILL.md",
+      "result": {
+        "text": "12+8 = 20",
+        "expression": "12+8",
+        "value": 20,
+        "citations": []
+      }
+    },
+    {
+      "tool": "export_report",
+      "argument": "task report",
+      "worker": "Orchestrator",
+      "skill": "confirmation policy"
+    }
+  ],
+  "events": [
+    {
+      "time": "2026-12-18T14:25:24+00:00",
+      "event": "created"
+    },
+    {
+      "time": "2026-12-18T14:25:24+00:00",
+      "event": "tool_started",
+      "tool": "search_rubric",
+      "step": 1
+    },
+    {
+      "time": "2026-12-18T14:25:26+00:00",
+      "event": "tool_finished",
+      "tool": "search_rubric"
+    },
+    {
+      "time": "2026-12-18T14:25:26+00:00",
+      "event": "tool_started",
+      "tool": "calculate",
+      "step": 2
+    },
+    {
+      "time": "2026-12-18T14:25:26+00:00",
+      "event": "tool_finished",
+      "tool": "calculate"
+    },
+    {
+      "time": "2026-12-18T14:25:26+00:00",
+      "event": "confirmation_requested",
+      "tool": "export_report"
+    }
+  ]
+}

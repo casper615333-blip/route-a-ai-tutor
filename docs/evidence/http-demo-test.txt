@@ -1,0 +1,18 @@
+127.0.0.1 - - [18/Dec/2026 22:25:24] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 22:25:24] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 22:25:24] "GET /api/eval HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 22:25:24] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 22:25:24] "GET /app.js HTTP/1.1" 200 -
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+Processing request of type CallToolRequest
+Processing request of type ListToolsRequest
+127.0.0.1 - - [18/Dec/2026 22:25:26] "POST /api/tasks HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 22:25:26] "GET /api/exports/4e104de3843945fca3e1b6487abf5b9c HTTP/1.1" 403 -
+127.0.0.1 - - [18/Dec/2026 22:25:26] "GET /api/tasks/4e104de3843945fca3e1b6487abf5b9c HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 22:25:26] "POST /api/tasks/4e104de3843945fca3e1b6487abf5b9c/resume HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 22:25:26] "GET /api/exports/4e104de3843945fca3e1b6487abf5b9c HTTP/1.1" 200 -
+127.0.0.1 - - [18/Dec/2026 22:25:26] "GET /api/tasks/4e104de3843945fca3e1b6487abf5b9c HTTP/1.1" 200 -
+PASS: HTML, CSS/JS, health and evaluation served locally
+PASS: MCP and calculator executed; export blocked before approval
+PASS: explicit confirmation, state restored and export downloaded

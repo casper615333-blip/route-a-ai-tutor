@@ -1,0 +1,12 @@
+[
+ {"id":"Q01","question":"S1 自建 agent loop 至少要有幾個工具？","expected_id":"S1","expected_text":"至少 2 個工具"},
+ {"id":"Q02","question":"S2 評估集要幾題？","expected_id":"S2","expected_text":"10 題評估集"},
+ {"id":"Q03","question":"S3 自我改進需要做哪些比較？","expected_id":"S3","expected_text":"前後數字"},
+ {"id":"Q04","question":"Docker compose 和 GitHub Actions 是哪個項目的要求？","expected_id":"S4","expected_text":"GitHub Actions"},
+ {"id":"Q05","question":"README 和治理說明要包含哪些內容？","expected_id":"S5","expected_text":"主要風險"},
+ {"id":"Q06","question":"口頭上台報告與問答的要求是什麼？","expected_id":"S6","expected_text":"Q&A"},
+ {"id":"Q07","question":"如果想拚額外分數，能做哪些功能？","expected_id":"BONUS","expected_text":"每項 +2"},
+ {"id":"Q08","question":"需要在網路上架才能交作業嗎？","expected_id":"REPO","expected_text":"不需要部署到雲端"},
+ {"id":"Q09","question":"repo 必備檔案有哪些？","expected_id":"FILES","expected_text":"CONTRIBUTIONS.md"},
+ {"id":"Q10","question":"六項加起來總分多少，沒展示怎麼扣分？","expected_id":"TOTAL","expected_text":"合計 50 分"}
+]

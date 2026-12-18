@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Route A · 評分 AI 助教</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header class="top"><div class="brand"><span class="logo">A</span><div><b>Route A</b><small>期末專案評分助教</small></div></div><span class="status"><i></i> 本機運行 · v1.0</span></header>
+<main>
+<section class="hero">
+ <div><div class="eyebrow">AI PROJECT ASSISTANT</div><h1>期末專案評分助教</h1><p>根據路線 A 評分規則，查詢要求、計算分數，並在確認後匯出有來源的結果。</p></div>
+ <div class="hero-stats"><div><strong>10</strong><span>知識片段</span></div><div><strong>4</strong><span>步數上限</span></div><div><strong>2</strong><span>專責 Worker</span></div></div>
+</section>
+<div class="layout">
+ <section class="card input-card">
+  <div class="section-head"><h2>建立任務</h2><span class="sub">Orchestrator</span></div>
+  <label for="query">你的問題</label><textarea id="query" rows="4">請查詢 S1 滿分需要什麼，再計算 12+8，並匯出結果</textarea>
+  <div class="examples"><button data-example="S2 評估集要幾題？">查詢評分</button><button data-example="幫我計算 12+8+8+8+4+10">計算總分</button><button data-example="需要在網路上架才能交作業嗎？">查詢繳交</button></div>
+  <div class="controls"><label>檢索版本<select id="version"><option value="improved">改進版 · 同義詞規則</option><option value="baseline">基準版</option></select></label><button id="run" class="primary">執行任務 <span>→</span></button></div>
+  <details class="resume"><summary>載入先前任務</summary><div><input id="task-id" placeholder="輸入任務 ID"><button id="load">載入</button></div></details>
+  <p id="error" role="alert"></p>
+ </section>
+ <section class="card eval-card">
+  <div class="section-head"><h2>檢索評估</h2><span class="sub">10 題固定測試集</span></div>
+  <div class="eval-big" id="eval-value">—<small> 正確率</small></div>
+  <p class="muted">正確引用 ID 與答案關鍵文字同時吻合</p>
+  <div class="bar-row"><span>基準版</span><div class="bar"><i id="base-bar"></i></div><b id="base-n">—</b></div>
+  <div class="bar-row"><span>改進版</span><div class="bar"><i id="new-bar"></i></div><b id="new-n">—</b></div>
+  <div class="callout"><b>自我改進</b><span>增加同義詞規則，改善口語查詢的向量檢索結果。</span></div>
+ </section>
+ <section class="card run-card">
+  <div class="section-head"><h2>Agent 執行流程</h2><span class="phase" id="status">等待任務</span></div>
+  <div id="steps" class="steps"><p class="muted">輸入問題並按下執行任務，即可看到工具呼叫與執行狀態。</p></div>
+  <div id="approval" hidden><b>需要人工確認</b><p>匯出工具將在本機建立報告文字檔。是否允許執行？</p><div><button id="yes" class="primary">確認匯出</button><button id="no" class="secondary">拒絕</button></div></div>
+  <div id="task-meta"></div>
+ </section>
+ <section class="card result-card">
+  <div class="section-head"><h2>回答與引用</h2><a id="download" hidden>下載報告 ↓</a></div>
+  <div id="answers"><p class="muted">尚無回答。</p></div>
+ </section>
+</div>
+<footer>本機示範 · 資料來源：路線 A 實際評分方式 · 請以教師公告為準</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,27 @@
+test_agent_multitool_confirmation_persist (test_agent.AgentTests.test_agent_multitool_confirmation_persist) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+Processing request of type CallToolRequest
+Processing request of type ListToolsRequest
+ok
+test_denied_export (test_agent.AgentTests.test_denied_export) ... ok
+test_invalid_ids (test_agent.AgentTests.test_invalid_ids) ... ok
+test_resume_after_interruption_cannot_bypass_confirmation (test_agent.AgentTests.test_resume_after_interruption_cannot_bypass_confirmation) ... ok
+test_step_bound (test_agent.AgentTests.test_step_bound) ... ok
+test_unknown_topic_abstains (test_agent.AgentTests.test_unknown_topic_abstains) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+Processing request of type CallToolRequest
+Processing request of type ListToolsRequest
+ok
+test_actual_mcp_transport (test_agent.ToolTests.test_actual_mcp_transport) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+Processing request of type CallToolRequest
+Processing request of type ListToolsRequest
+ok
+test_rules_improve (test_agent.ToolTests.test_rules_improve) ... ok
+test_safe_calculator (test_agent.ToolTests.test_safe_calculator) ... ok
+test_vector_database (test_agent.ToolTests.test_vector_database) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.560s
+
+OK

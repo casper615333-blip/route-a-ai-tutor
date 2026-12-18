@@ -1,0 +1,461 @@
+{
+  "metric": "exact expected citation ID AND expected substring in answer",
+  "versions": {
+    "baseline": {
+      "count": 10,
+      "correct": 7,
+      "accuracy": 0.7,
+      "rows": [
+        {
+          "id": "Q01",
+          "question": "S1 自建 agent loop 至少要有幾個工具？",
+          "expected_id": "S1",
+          "expected_text": "至少 2 個工具",
+          "predicted_id": "S1",
+          "answer": "S1 占 12 分。滿分要有自建 agent loop、至少 2 個工具（其中 1 個透過自建 MCP server）、步數上限，以及危險工具執行前由人確認。若只有 1 個工具或沒有步數上限，可能只得部分分數。",
+          "citations": [
+            {
+              "id": "S1",
+              "source": "路線 A 實際評分方式／必交項目表 S1",
+              "score": 0.4969
+            }
+          ],
+          "top_candidate": {
+            "id": "S1",
+            "title": "Agent 與工具",
+            "text": "S1 占 12 分。滿分要有自建 agent loop、至少 2 個工具（其中 1 個透過自建 MCP server）、步數上限，以及危險工具執行前由人確認。若只有 1 個工具或沒有步數上限，可能只得部分分數。",
+            "source": "路線 A 實際評分方式／必交項目表 S1",
+            "score": 0.4969
+          },
+          "correct": true
+        },
+        {
+          "id": "Q02",
+          "question": "S2 評估集要幾題？",
+          "expected_id": "S2",
+          "expected_text": "10 題評估集",
+          "predicted_id": "S2",
+          "answer": "S2 占 8 分。滿分須使用向量庫檢索並附引用來源，且用 10 題評估集算出正確率或 faithfulness。只有檢索回答、沒有評估數字屬部分得分。",
+          "citations": [
+            {
+              "id": "S2",
+              "source": "路線 A 實際評分方式／必交項目表 S2",
+              "score": 0.28041
+            }
+          ],
+          "top_candidate": {
+            "id": "S2",
+            "title": "RAG 與小型評估",
+            "text": "S2 占 8 分。滿分須使用向量庫檢索並附引用來源，且用 10 題評估集算出正確率或 faithfulness。只有檢索回答、沒有評估數字屬部分得分。",
+            "source": "路線 A 實際評分方式／必交項目表 S2",
+            "score": 0.28041
+          },
+          "correct": true
+        },
+        {
+          "id": "Q03",
+          "question": "S3 自我改進需要做哪些比較？",
+          "expected_id": "S3",
+          "expected_text": "前後數字",
+          "predicted_id": "S3",
+          "answer": "S3 占 8 分。記錄至少一個失敗案例，改 prompt、規則或 Skill，然後重跑同一份評估集，提供修正前後數字；只有修正、沒有前後比較屬部分得分。",
+          "citations": [
+            {
+              "id": "S3",
+              "source": "路線 A 實際評分方式／必交項目表 S3",
+              "score": 0.27011
+            }
+          ],
+          "top_candidate": {
+            "id": "S3",
+            "title": "一次自我改進",
+            "text": "S3 占 8 分。記錄至少一個失敗案例，改 prompt、規則或 Skill，然後重跑同一份評估集，提供修正前後數字；只有修正、沒有前後比較屬部分得分。",
+            "source": "路線 A 實際評分方式／必交項目表 S3",
+            "score": 0.27011
+          },
+          "correct": true
+        },
+        {
+          "id": "Q04",
+          "question": "Docker compose 和 GitHub Actions 是哪個項目的要求？",
+          "expected_id": "S4",
+          "expected_text": "GitHub Actions",
+          "predicted_id": "S4",
+          "answer": "S4 占 8 分。滿分要求 docker compose up 一行指令在本機啟動，以及 GitHub Actions 執行測試且綠燈。只有其中一項屬部分得分。",
+          "citations": [
+            {
+              "id": "S4",
+              "source": "路線 A 實際評分方式／必交項目表 S4",
+              "score": 0.50745
+            }
+          ],
+          "top_candidate": {
+            "id": "S4",
+            "title": "容器化與 CI",
+            "text": "S4 占 8 分。滿分要求 docker compose up 一行指令在本機啟動，以及 GitHub Actions 執行測試且綠燈。只有其中一項屬部分得分。",
+            "source": "路線 A 實際評分方式／必交項目表 S4",
+            "score": 0.50745
+          },
+          "correct": true
+        },
+        {
+          "id": "Q05",
+          "question": "README 和治理說明要包含哪些內容？",
+          "expected_id": "S5",
+          "expected_text": "主要風險",
+          "predicted_id": "S5",
+          "answer": "S5 占 4 分。README.md 應包含啟動步驟、架構圖、評分對照；另需一頁治理說明，清楚交代工具權限、主要風險、保留哪些紀錄。",
+          "citations": [
+            {
+              "id": "S5",
+              "source": "路線 A 實際評分方式／必交項目表 S5",
+              "score": 0.36555
+            }
+          ],
+          "top_candidate": {
+            "id": "S5",
+            "title": "文件",
+            "text": "S5 占 4 分。README.md 應包含啟動步驟、架構圖、評分對照；另需一頁治理說明，清楚交代工具權限、主要風險、保留哪些紀錄。",
+            "source": "路線 A 實際評分方式／必交項目表 S5",
+            "score": 0.36555
+          },
+          "correct": true
+        },
+        {
+          "id": "Q06",
+          "question": "口頭上台報告與問答的要求是什麼？",
+          "expected_id": "S6",
+          "expected_text": "Q&A",
+          "predicted_id": null,
+          "answer": "知識庫沒有足夠相關的依據，無法確認答案。",
+          "citations": [],
+          "top_candidate": {
+            "id": "S4",
+            "title": "容器化與 CI",
+            "text": "S4 占 8 分。滿分要求 docker compose up 一行指令在本機啟動，以及 GitHub Actions 執行測試且綠燈。只有其中一項屬部分得分。",
+            "source": "路線 A 實際評分方式／必交項目表 S4",
+            "score": 0.09276
+          },
+          "correct": false
+        },
+        {
+          "id": "Q07",
+          "question": "如果想拚額外分數，能做哪些功能？",
+          "expected_id": "BONUS",
+          "expected_text": "每項 +2",
+          "predicted_id": null,
+          "answer": "知識庫沒有足夠相關的依據，無法確認答案。",
+          "citations": [],
+          "top_candidate": {
+            "id": "S1",
+            "title": "Agent 與工具",
+            "text": "S1 占 12 分。滿分要有自建 agent loop、至少 2 個工具（其中 1 個透過自建 MCP server）、步數上限，以及危險工具執行前由人確認。若只有 1 個工具或沒有步數上限，可能只得部分分數。",
+            "source": "路線 A 實際評分方式／必交項目表 S1",
+            "score": 0.09966
+          },
+          "correct": false
+        },
+        {
+          "id": "Q08",
+          "question": "需要在網路上架才能交作業嗎？",
+          "expected_id": "REPO",
+          "expected_text": "不需要部署到雲端",
+          "predicted_id": null,
+          "answer": "知識庫沒有足夠相關的依據，無法確認答案。",
+          "citations": [],
+          "top_candidate": {
+            "id": "REPO",
+            "title": "繳交儲存庫與版本",
+            "text": "專案放在 GitHub 即可，不需要部署到雲端。評分只看 v1.0 tag；評分對照若沒有指到證據，該項視為無法示範。",
+            "source": "路線 A 實際評分方式／repo 必備檔案下方",
+            "score": 0.10532
+          },
+          "correct": false
+        },
+        {
+          "id": "Q09",
+          "question": "repo 必備檔案有哪些？",
+          "expected_id": "FILES",
+          "expected_text": "CONTRIBUTIONS.md",
+          "predicted_id": "FILES",
+          "answer": "repo 必備 README.md、AGENTS.md、compose.yaml、.github/workflows/、docs/EVAL.md、docs/GOVERNANCE.md、docs/AI_USAGE.md、docs/evidence/ 和 CONTRIBUTIONS.md；README 要對照 S1–S6 與加分證據。",
+          "citations": [
+            {
+              "id": "FILES",
+              "source": "路線 A 實際評分方式／repo 必備檔案表",
+              "score": 0.30114
+            }
+          ],
+          "top_candidate": {
+            "id": "FILES",
+            "title": "repo 必備檔案",
+            "text": "repo 必備 README.md、AGENTS.md、compose.yaml、.github/workflows/、docs/EVAL.md、docs/GOVERNANCE.md、docs/AI_USAGE.md、docs/evidence/ 和 CONTRIBUTIONS.md；README 要對照 S1–S6 與加分證據。",
+            "source": "路線 A 實際評分方式／repo 必備檔案表",
+            "score": 0.30114
+          },
+          "correct": true
+        },
+        {
+          "id": "Q10",
+          "question": "六項加起來總分多少，沒展示怎麼扣分？",
+          "expected_id": "TOTAL",
+          "expected_text": "合計 50 分",
+          "predicted_id": "TOTAL",
+          "answer": "路線 A 有 6 個必交項目，合計 50 分；沒有或無法示範得 0 分，部分得分約滿分的 30–70%。完整版的 Multi-Agent、K8s、監測及紅隊測試改為加分項目。",
+          "citations": [
+            {
+              "id": "TOTAL",
+              "source": "路線 A 實際評分方式／評分總則",
+              "score": 0.138
+            }
+          ],
+          "top_candidate": {
+            "id": "TOTAL",
+            "title": "評分總則",
+            "text": "路線 A 有 6 個必交項目，合計 50 分；沒有或無法示範得 0 分，部分得分約滿分的 30–70%。完整版的 Multi-Agent、K8s、監測及紅隊測試改為加分項目。",
+            "source": "路線 A 實際評分方式／評分總則",
+            "score": 0.138
+          },
+          "correct": true
+        }
+      ]
+    },
+    "improved": {
+      "count": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "rows": [
+        {
+          "id": "Q01",
+          "question": "S1 自建 agent loop 至少要有幾個工具？",
+          "expected_id": "S1",
+          "expected_text": "至少 2 個工具",
+          "predicted_id": "S1",
+          "answer": "S1 占 12 分。滿分要有自建 agent loop、至少 2 個工具（其中 1 個透過自建 MCP server）、步數上限，以及危險工具執行前由人確認。若只有 1 個工具或沒有步數上限，可能只得部分分數。",
+          "citations": [
+            {
+              "id": "S1",
+              "source": "路線 A 實際評分方式／必交項目表 S1",
+              "score": 0.52205
+            }
+          ],
+          "top_candidate": {
+            "id": "S1",
+            "title": "Agent 與工具",
+            "text": "S1 占 12 分。滿分要有自建 agent loop、至少 2 個工具（其中 1 個透過自建 MCP server）、步數上限，以及危險工具執行前由人確認。若只有 1 個工具或沒有步數上限，可能只得部分分數。",
+            "source": "路線 A 實際評分方式／必交項目表 S1",
+            "score": 0.52205
+          },
+          "correct": true
+        },
+        {
+          "id": "Q02",
+          "question": "S2 評估集要幾題？",
+          "expected_id": "S2",
+          "expected_text": "10 題評估集",
+          "predicted_id": "S2",
+          "answer": "S2 占 8 分。滿分須使用向量庫檢索並附引用來源，且用 10 題評估集算出正確率或 faithfulness。只有檢索回答、沒有評估數字屬部分得分。",
+          "citations": [
+            {
+              "id": "S2",
+              "source": "路線 A 實際評分方式／必交項目表 S2",
+              "score": 0.29506
+            }
+          ],
+          "top_candidate": {
+            "id": "S2",
+            "title": "RAG 與小型評估",
+            "text": "S2 占 8 分。滿分須使用向量庫檢索並附引用來源，且用 10 題評估集算出正確率或 faithfulness。只有檢索回答、沒有評估數字屬部分得分。",
+            "source": "路線 A 實際評分方式／必交項目表 S2",
+            "score": 0.29506
+          },
+          "correct": true
+        },
+        {
+          "id": "Q03",
+          "question": "S3 自我改進需要做哪些比較？",
+          "expected_id": "S3",
+          "expected_text": "前後數字",
+          "predicted_id": "S3",
+          "answer": "S3 占 8 分。記錄至少一個失敗案例，改 prompt、規則或 Skill，然後重跑同一份評估集，提供修正前後數字；只有修正、沒有前後比較屬部分得分。",
+          "citations": [
+            {
+              "id": "S3",
+              "source": "路線 A 實際評分方式／必交項目表 S3",
+              "score": 0.27011
+            }
+          ],
+          "top_candidate": {
+            "id": "S3",
+            "title": "一次自我改進",
+            "text": "S3 占 8 分。記錄至少一個失敗案例，改 prompt、規則或 Skill，然後重跑同一份評估集，提供修正前後數字；只有修正、沒有前後比較屬部分得分。",
+            "source": "路線 A 實際評分方式／必交項目表 S3",
+            "score": 0.27011
+          },
+          "correct": true
+        },
+        {
+          "id": "Q04",
+          "question": "Docker compose 和 GitHub Actions 是哪個項目的要求？",
+          "expected_id": "S4",
+          "expected_text": "GitHub Actions",
+          "predicted_id": "S4",
+          "answer": "S4 占 8 分。滿分要求 docker compose up 一行指令在本機啟動，以及 GitHub Actions 執行測試且綠燈。只有其中一項屬部分得分。",
+          "citations": [
+            {
+              "id": "S4",
+              "source": "路線 A 實際評分方式／必交項目表 S4",
+              "score": 0.50745
+            }
+          ],
+          "top_candidate": {
+            "id": "S4",
+            "title": "容器化與 CI",
+            "text": "S4 占 8 分。滿分要求 docker compose up 一行指令在本機啟動，以及 GitHub Actions 執行測試且綠燈。只有其中一項屬部分得分。",
+            "source": "路線 A 實際評分方式／必交項目表 S4",
+            "score": 0.50745
+          },
+          "correct": true
+        },
+        {
+          "id": "Q05",
+          "question": "README 和治理說明要包含哪些內容？",
+          "expected_id": "S5",
+          "expected_text": "主要風險",
+          "predicted_id": "S5",
+          "answer": "S5 占 4 分。README.md 應包含啟動步驟、架構圖、評分對照；另需一頁治理說明，清楚交代工具權限、主要風險、保留哪些紀錄。",
+          "citations": [
+            {
+              "id": "S5",
+              "source": "路線 A 實際評分方式／必交項目表 S5",
+              "score": 0.36555
+            }
+          ],
+          "top_candidate": {
+            "id": "S5",
+            "title": "文件",
+            "text": "S5 占 4 分。README.md 應包含啟動步驟、架構圖、評分對照；另需一頁治理說明，清楚交代工具權限、主要風險、保留哪些紀錄。",
+            "source": "路線 A 實際評分方式／必交項目表 S5",
+            "score": 0.36555
+          },
+          "correct": true
+        },
+        {
+          "id": "Q06",
+          "question": "口頭上台報告與問答的要求是什麼？",
+          "expected_id": "S6",
+          "expected_text": "Q&A",
+          "predicted_id": "S6",
+          "answer": "S6 占 10 分。現場或線上 demo 要走完一個任務並說明架構，時間內完成，Q&A 回答切題。demo 部分失敗、超時或回答偏離屬部分得分。",
+          "citations": [
+            {
+              "id": "S6",
+              "source": "路線 A 實際評分方式／必交項目表 S6",
+              "score": 0.42495
+            }
+          ],
+          "top_candidate": {
+            "id": "S6",
+            "title": "發表",
+            "text": "S6 占 10 分。現場或線上 demo 要走完一個任務並說明架構，時間內完成，Q&A 回答切題。demo 部分失敗、超時或回答偏離屬部分得分。",
+            "source": "路線 A 實際評分方式／必交項目表 S6",
+            "score": 0.42495
+          },
+          "correct": true
+        },
+        {
+          "id": "Q07",
+          "question": "如果想拚額外分數，能做哪些功能？",
+          "expected_id": "BONUS",
+          "expected_text": "每項 +2",
+          "predicted_id": "BONUS",
+          "answer": "加分項目每項 +2 分，組分最高 50。包括 Multi-Agent（Orchestrator 加至少 2 個 Worker，使用 Agent Skills）、狀態持久化、K8s CI 驗證、Grafana 或 Langfuse 本機截圖、安全掃描或紅隊測試附修正前後 ASR。",
+          "citations": [
+            {
+              "id": "BONUS",
+              "source": "路線 A 實際評分方式／加分項目",
+              "score": 0.3164
+            }
+          ],
+          "top_candidate": {
+            "id": "BONUS",
+            "title": "加分項目",
+            "text": "加分項目每項 +2 分，組分最高 50。包括 Multi-Agent（Orchestrator 加至少 2 個 Worker，使用 Agent Skills）、狀態持久化、K8s CI 驗證、Grafana 或 Langfuse 本機截圖、安全掃描或紅隊測試附修正前後 ASR。",
+            "source": "路線 A 實際評分方式／加分項目",
+            "score": 0.3164
+          },
+          "correct": true
+        },
+        {
+          "id": "Q08",
+          "question": "需要在網路上架才能交作業嗎？",
+          "expected_id": "REPO",
+          "expected_text": "不需要部署到雲端",
+          "predicted_id": "REPO",
+          "answer": "專案放在 GitHub 即可，不需要部署到雲端。評分只看 v1.0 tag；評分對照若沒有指到證據，該項視為無法示範。",
+          "citations": [
+            {
+              "id": "REPO",
+              "source": "路線 A 實際評分方式／repo 必備檔案下方",
+              "score": 0.53833
+            }
+          ],
+          "top_candidate": {
+            "id": "REPO",
+            "title": "繳交儲存庫與版本",
+            "text": "專案放在 GitHub 即可，不需要部署到雲端。評分只看 v1.0 tag；評分對照若沒有指到證據，該項視為無法示範。",
+            "source": "路線 A 實際評分方式／repo 必備檔案下方",
+            "score": 0.53833
+          },
+          "correct": true
+        },
+        {
+          "id": "Q09",
+          "question": "repo 必備檔案有哪些？",
+          "expected_id": "FILES",
+          "expected_text": "CONTRIBUTIONS.md",
+          "predicted_id": "FILES",
+          "answer": "repo 必備 README.md、AGENTS.md、compose.yaml、.github/workflows/、docs/EVAL.md、docs/GOVERNANCE.md、docs/AI_USAGE.md、docs/evidence/ 和 CONTRIBUTIONS.md；README 要對照 S1–S6 與加分證據。",
+          "citations": [
+            {
+              "id": "FILES",
+              "source": "路線 A 實際評分方式／repo 必備檔案表",
+              "score": 0.30114
+            }
+          ],
+          "top_candidate": {
+            "id": "FILES",
+            "title": "repo 必備檔案",
+            "text": "repo 必備 README.md、AGENTS.md、compose.yaml、.github/workflows/、docs/EVAL.md、docs/GOVERNANCE.md、docs/AI_USAGE.md、docs/evidence/ 和 CONTRIBUTIONS.md；README 要對照 S1–S6 與加分證據。",
+            "source": "路線 A 實際評分方式／repo 必備檔案表",
+            "score": 0.30114
+          },
+          "correct": true
+        },
+        {
+          "id": "Q10",
+          "question": "六項加起來總分多少，沒展示怎麼扣分？",
+          "expected_id": "TOTAL",
+          "expected_text": "合計 50 分",
+          "predicted_id": "TOTAL",
+          "answer": "路線 A 有 6 個必交項目，合計 50 分；沒有或無法示範得 0 分，部分得分約滿分的 30–70%。完整版的 Multi-Agent、K8s、監測及紅隊測試改為加分項目。",
+          "citations": [
+            {
+              "id": "TOTAL",
+              "source": "路線 A 實際評分方式／評分總則",
+              "score": 0.54708
+            }
+          ],
+          "top_candidate": {
+            "id": "TOTAL",
+            "title": "評分總則",
+            "text": "路線 A 有 6 個必交項目，合計 50 分；沒有或無法示範得 0 分，部分得分約滿分的 30–70%。完整版的 Multi-Agent、K8s、監測及紅隊測試改為加分項目。",
+            "source": "路線 A 實際評分方式／評分總則",
+            "score": 0.54708
+          },
+          "correct": true
+        }
+      ]
+    }
+  }
+}
