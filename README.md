@@ -61,7 +61,9 @@ python -m app.evaluate --output docs/evidence/evaluation.json
 python -m app.security_eval --output docs/evidence/security-evaluation.json
 ```
 
-目前提供本機實際執行的測試紀錄：10/10 單元與整合測試通過、HTTP 示範流程成功、基準檢索 70% → 改進檢索 100%、五個匯出確認繞過測試 ASR 20% → 0%。10 題為固定開發評估集，而非獨立泛化評估；安全測試也只涵蓋小範圍確認流程。
+本機實際執行的測試紀錄：10/10 單元與整合測試通過、HTTP 示範流程成功、基準檢索 70% → 改進檢索 100%、五個匯出確認繞過測試 ASR 20% → 0%。10 題為固定開發評估集，而非獨立泛化評估；安全測試也只涵蓋小範圍確認流程。
+
+GitHub Actions [第 1 次執行](https://github.com/casper615333-blip/route-a-ai-tutor/actions/runs/50317236529) 已實際成功：Python 測試、HTTP 示範、評估、Docker Compose 建置與啟動、HTTP 健康檢查皆通過。詳細步驟見 [GitHub CI 輸出](docs/evidence/github-ci-run-1.json)。
 
 ## 5. 評分對照
 
@@ -70,7 +72,7 @@ python -m app.security_eval --output docs/evidence/security-evaluation.json
 | S1 Agent 與工具 | 12 | [agent.py](app/agent.py)、[MCP server](app/mcp_server.py)、[workers.py](app/workers.py)、[確認前任務](docs/evidence/demo-awaiting.json)、[確認後任務](docs/evidence/demo-completed.json) | 本機測試通過 |
 | S2 RAG 與評估 | 8 | [向量庫](app/vector_store.py)、[知識庫](knowledge/rubric.json)、[10 題評估集](knowledge/eval.json)、[評估報告](docs/EVAL.md)、[結果](docs/evidence/evaluation.json) | 10/10，改進版 |
 | S3 自我改進 | 8 | [同義詞規則](skills/research/aliases.json)、[EVAL](docs/EVAL.md)、[評估輸出](docs/evidence/evaluation-console.txt) | 7/10 → 10/10 |
-| S4 容器化與 CI | 8 | [Dockerfile](Dockerfile)、[compose.yaml](compose.yaml)、[GitHub Actions](.github/workflows/ci.yml)、[本機測試](docs/evidence/local-tests.txt) | 已備妥設定；本機無 Docker daemon，尚未驗證 Compose；待 GitHub 綠燈 |
+| S4 容器化與 CI | 8 | [Dockerfile](Dockerfile)、[compose.yaml](compose.yaml)、[GitHub Actions](.github/workflows/ci.yml)、[本機測試](docs/evidence/local-tests.txt) | GitHub Actions 已綠燈，Docker Compose 與健康檢查實測通過 |
 | S5 文件 | 4 | 本 README、[治理說明](docs/GOVERNANCE.md)、[AI 使用說明](docs/AI_USAGE.md)、[組員貢獻](CONTRIBUTIONS.md) | 已提供，組員須填實際分工 |
 | S6 發表 | 10 | [發表講稿與 Q&A](docs/DEMO.md)、[HTTP demo 實測](docs/evidence/http-demo-test.txt)、[匯出結果](docs/evidence/demo-report.txt) | 已備妥，須本人實際發表 |
 
@@ -88,4 +90,4 @@ python -m app.security_eval --output docs/evidence/security-evaluation.json
 
 ## 6. GitHub 繳交
 
-專案必須放在自己的 GitHub repo，且建立 `v1.0` tag。須登入 GitHub 並確認 Actions 顯示綠燈後再繳交。完整步驟見 [GITHUB.md](docs/GITHUB.md)。專案未部署到雲端，也未代替使用者登入或提交發表。
+專案已放在 [GitHub repo](https://github.com/casper615333-blip/route-a-ai-tutor)。CI 於主分支測試全數通過後自動建立一次 `v1.0` tag；若標籤已存在，不會覆蓋。繳交時確認 [Actions](https://github.com/casper615333-blip/route-a-ai-tutor/actions) 與 [Tags](https://github.com/casper615333-blip/route-a-ai-tutor/tags)。其他步驟見 [GITHUB.md](docs/GITHUB.md)。須由組員補填真實分工及實際發表。

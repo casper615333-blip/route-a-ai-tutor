@@ -1,5 +1,7 @@
 # GitHub 上傳與繳交操作
 
+本次專案已上傳至 https://github.com/casper615333-blip/route-a-ai-tutor 。第一次 GitHub Actions 已綠燈。主分支測試通過後將自動建立一次 v1.0 tag，不覆蓋既有標籤。下方保留手動上傳說明，以便備份或另建儲存庫；本次不需重新執行。
+
 1. 登入自己的 GitHub，在 **New repository** 建立空的 repo（建議名稱 route-a-ai-tutor）。不要初始化 README、license 或 .gitignore，因為專案已包含。
 2. 將 ZIP 解壓縮，在 route-a-ai-tutor 資料夾位置開啟 PowerShell。壓縮檔含已初始化並標記 v1.0 的 Git repo。
 3. 若補填了真實組員貢獻或新增證據，先執行（替換為自己的姓名和 email）：
@@ -28,4 +30,4 @@ git push origin v1.0
 6. GitHub repo 的 Tags 頁面要能看到 v1.0。繳交老師要求的 repo 網址與 tag。
 
 ## 證據補充
-在自己電腦完成 Docker 啟動，以及 Actions 綠燈後，保存真實截圖在 docs/evidence/。目前專案已含本機測試、HTTP demo、評估和安全測試的原始輸出；尚無真正的 Docker 與 GitHub Actions 成功截圖。不可使用假截圖。若要求 repo 中的 v1.0 tag 含 CI 截圖，請遵循教師允許的 tag 更新方式。
+在自己電腦完成 Docker 啟動，以及 Actions 綠燈後，保存真實截圖在 docs/evidence/。目前專案已含本機測試、HTTP demo、評估、安全測試和成功的 GitHub Actions 步驟摘要；尚無瀏覽器截圖。不可使用假截圖。若要求 repo 中的 v1.0 tag 含 CI 截圖，請遵循教師允許的 tag 更新方式。

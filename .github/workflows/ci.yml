@@ -38,3 +38,24 @@ jobs:
       - run: curl --fail http://localhost:8080/health
       - if: always()
         run: docker compose logs && docker compose down
+  publish-v1:
+    name: Publish v1.0 after successful CI
+    needs: test
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Create immutable v1.0 tag if not present
+        shell: bash
+        run: |
+          if git show-ref --verify --quiet refs/tags/v1.0; then
+            echo "v1.0 already exists; leaving the submitted version unchanged."
+          else
+            git tag v1.0 "$GITHUB_SHA"
+            git push origin refs/tags/v1.0
+          fi

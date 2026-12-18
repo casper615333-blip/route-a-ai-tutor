@@ -5,4 +5,6 @@
 - demo-awaiting.json、demo-completed.json、demo-report.txt：HTTP demo 實際匯出。
 - security-evaluation.json、security-console.txt：小型確認流程紅隊測試 ASR 20% → 0%。
 
-未包含 UI 真實瀏覽器截圖（建立環境缺少可用瀏覽器執行檔）、Docker Compose 成功截圖（未安裝 Docker）或 GitHub Actions 綠燈截圖（未登入 GitHub）。需在本人電腦及 GitHub 上完成後依課程要求補入。
+- github-ci-run-1.json：GitHub Actions 第 1 次成功執行的原始步驟摘要，包含 Docker Compose 建置、容器啟動與 HTTP 健康檢查。
+
+可直接查看 [GitHub Actions 綠燈](https://github.com/casper615333-blip/route-a-ai-tutor/actions/runs/50317236529)。未附 UI 真實瀏覽器截圖或 Actions 截圖，請依教師要求在自己的瀏覽器補充截圖。
